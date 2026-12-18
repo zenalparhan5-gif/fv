@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#031329">
+  <title>X HAMSTER — Informasi, Tutorial, Teknologi, Tips</title>
+  <style>
+    :root {
+      --bg: #020b1b;
+      --panel: #061b35;
+      --panel2: #07172c;
+      --cyan: #08d9f4;
+      --blue: #0878f9;
+      --border: #087bd5;
+      --text: #f3f8ff;
+      --muted: #c5d3e5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 0 15%, rgba(0,91,255,.22), transparent 35%),
+        radial-gradient(ellipse at 100% 70%, rgba(0,91,255,.17), transparent 30%),
+        var(--bg);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    .site-header {
+      padding: 18px 14px 16px;
+      text-align: center;
+      background: linear-gradient(110deg, #03112a, #05244b 52%, #020d20);
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: clamp(25px, 6vw, 36px);
+      font-weight: 800;
+      font-style: italic;
+      letter-spacing: -.8px;
+      color: var(--cyan);
+      text-shadow: 0 0 16px rgba(0,217,244,.25);
+    }
+    .brand .hamster { font-style: normal; font-size: .95em; }
+    .tagline { margin: 2px 0 0; color: #d7e7f8; font-size: 11px; }
+    main { width: min(100% - 22px, 980px); margin: 14px auto 28px; }
+    .panel {
+      background: linear-gradient(145deg, rgba(5,28,54,.98), rgba(2,16,34,.98));
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,119,255,.13), inset 0 0 18px rgba(0,119,255,.04);
+      padding: 14px;
+      margin: 14px 0;
+    }
+    .ad-slot {
+      min-height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #07172b;
+      border: 1px dashed rgba(7,190,245,.6);
+      border-radius: 11px;
+      margin: 12px 0;
+      text-align: center;
+      color: #a9c6e3;
+      padding: 8px;
+    }
+    .ad-slot small { display: block; font-size: 10px; letter-spacing: 1px; color: #8daac8; }
+    .ad-slot.banner { min-height: 90px; }
+    .ad-slot.native { min-height: 115px; }
+    .section-title {
+      margin: 0 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 21px;
+    }
+    .section-title:before {
+      content: "";
+      width: 6px;
+      height: 29px;
+      border-radius: 8px;
+      background: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+    }
+    .video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      border: 1px solid #48617d;
+      border-radius: 10px;
+      background: #000;
+    }
+    .community { text-align: center; padding: 20px 14px; }
+    .community h2, .thanks h2 {
+      color: var(--cyan);
+      margin: 0 0 3px;
+      font-size: clamp(23px, 5vw, 30px);
+    }
+    .community p, .thanks p { margin: 0 0 14px; color: var(--muted); }
+    .social-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: min(100%, 650px);
+      min-height: 50px;
+      margin: 10px auto 0;
+      padding: 12px 18px;
+      border-radius: 28px;
+      color: white;
+      font-weight: 700;
+      font-size: 16px;
+      text-align: center;
+    }
+    .facebook { background: linear-gradient(90deg, #0866ef, #087df8); }
+    .telegram { background: linear-gradient(90deg, #08bfe4, #06d5e9); color: #00162a; }
+    .thanks { text-align: center; padding: 22px 12px; }
+    footer {
+      border-top: 1px solid rgba(0,180,255,.35);
+      padding: 14px 12px 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      color: #c8d7e8;
+      font-size: 11px;
+    }
+    .design { color: var(--cyan); font-weight: 700; }
+    @media (min-width: 700px) {
+      main { margin-top: 22px; }
+      .panel { padding: 20px; }
+      .ad-slot.banner { min-height: 100px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><span class="hamster">🐹</span><span>X HAMSTER</span></div>
+    <p class="tagline">Informasi • Tutorial • Teknologi • Tips</p>
+  </header>
+
+  <main>
+    <!-- IKLAN 1: BANNER DISPLAY. Ganti komentar ini dengan kode banner Adsterra Anda. -->
+    <div class="ad-slot banner" aria-label="Area iklan banner">
+      <div><small>ADVERTISEMENT · BANNER</small>Tempel kode banner Adsterra di sini</div>
+    </div>
+
+    <section class="panel">
+      <h1 class="section-title">Judul Postingan Blog</h1>
+      <!-- Ganti VIDEO_ANDA.mp4 dengan URL video Anda, atau gunakan embed video yang sesuai. -->
+      <video class="video-frame" controls playsinline preload="metadata">
+        <source src="VIDEO_ANDA.mp4" type="video/mp4">
+        Browser Anda tidak mendukung pemutar video.
+      </video>
+    </section>
+
+    <!-- IKLAN 2: NATIVE ADS. Tempel kode Native Banner Adsterra di area ini. -->
+    <div class="ad-slot native" aria-label="Area iklan native">
+      <div><small>SPONSORED · NATIVE ADS</small>Tempel kode Native Ads Adsterra di sini</div>
+    </div>
+
+    <section class="panel community">
+      <h2>JOIN OUR COMMUNITY</h2>
+      <p>Join our community and get the latest updates.</p>
+      <!-- Ganti URL_FACEBOOK_ANDA dengan tautan grup Facebook Anda. -->
+      <a class="social-btn facebook" href="URL_FACEBOOK_ANDA" target="_blank" rel="noopener noreferrer">
+        f&nbsp;&nbsp; Group Facebook
+      </a>
+      <!-- Ganti URL_CHANNEL_TELEGRAM_ANDA dengan tautan channel Telegram Anda. -->
+      <a class="social-btn telegram" href="URL_CHANNEL_TELEGRAM_ANDA" target="_blank" rel="noopener noreferrer">
+        ➤&nbsp;&nbsp; Join Chanel TELEGRAM
+      </a>
+    </section>
+
+    <!-- IKLAN 3: BANNER DISPLAY bagian bawah. Tempel kode banner Adsterra Anda. -->
+    <div class="ad-slot banner" aria-label="Area iklan banner bawah">
+      <div><small>ADVERTISEMENT · BANNER</small>Tempel kode banner Adsterra di sini</div>
+    </div>
+
+    <section class="panel thanks">
+      <h2>Thank You For Visiting</h2>
+      <p>Stay tuned for more cool and unique updates.</p>
+    </section>
+
+    <footer>
+      <span>© 2026 X HAMSTER. All Rights Reserved.</span>
+      <span>Design by <span class="design">X HAMSTER</span></span>
+    </footer>
+  </main>
+
+  <!-- IKLAN POPUNDER: tempel script Popunder Adsterra dari dashboard Anda di sini.
+       Jangan menyalin script dari sumber yang tidak dikenal. Gunakan kode khusus
+       untuk situs Anda dan ikuti ketentuan frekuensi serta kebijakan Adsterra. -->
+</body>
+</html>
